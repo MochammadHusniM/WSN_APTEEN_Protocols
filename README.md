@@ -1,0 +1,1 @@
+Projek ini merupakan projek yang dimana menggunakan static clustering dengan jumlah node yang ditentukan dan hanya menggunakan 1 cluster saja. Jadi tidak adanya dynamic clustering pada projek ini, yang dimana node bisa berpindah dari cluster lainnya.
